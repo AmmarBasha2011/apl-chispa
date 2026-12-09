@@ -1,20 +1,20 @@
 {
-  "name": "chispa",
-  "package": "chispa",
-  "version": "1.0.0",
-  "title": "مكتبة chispa — مكتبة chispa للغة APL للغة APL",
-  "description": "مكتبة chispa للغة APL. كلمات عربية للغة APL تلف حزمة chispa.",
-  "entry": "chispa_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "chispa"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "chispa"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-chispa"
+ "name": "chispa",
+ "package": "chispa",
+ "version": "1.0.0",
+ "title": "مكتبة chispa للغة APL",
+ "description": "مكتبة chispa للغة APL. كلمات عربية للغة APL تلف حزمة chispa.",
+ "entry": "chispa_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "chispa"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "chispa"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-chispa"
 }
