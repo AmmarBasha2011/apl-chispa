@@ -3,7 +3,7 @@
  "package": "chispa",
  "version": "1.0.0",
  "title": "مكتبة chispa للغة APL",
- "description": "مكتبة chispa للغة APL. كلمات عربية للغة APL تلف حزمة chispa.",
+ "description": "أدوات مساعدة لاختبارات PySpark بأسماء عربية: مقارنة المصفوفات، وألوان المخرجات.",
  "entry": "chispa_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
